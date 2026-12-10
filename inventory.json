@@ -1,26 +1,10 @@
 {
   "dealership": "Terrace Chrysler Dodge Jeep Ram Ltd",
-  "generated_at": "2026-11-18T21:13:41",
-  "vehicle_count": 168,
+  "generated_at": "2026-12-10T16:04:04",
+  "vehicle_count": 175,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "RAM 1500 2014 for salein Terrace",
-      "vin": "1C6RR7GMXES294086",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/d8d4d3fd4af8.html",
-      "condition": "used",
-      "price": 14990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Toyota RAV4 2014 for salein Terrace",
-      "vin": "2T3BFREV5EW135607",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/3b562042eb6a.html",
-      "condition": "used",
-      "price": 17990.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "Dodge Grand Caravan 2016 for salein Terrace",
       "vin": "2C4RDGBG0GR223685",
@@ -38,19 +22,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "RAM 2500 2016 for salein Terrace",
-      "vin": "3C6UR5KL7GG286163",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/805094e3f237.html",
+      "name": "Dodge Grand Caravan 2017 for salein Terrace",
+      "vin": "2C4RDGBG7HR829731",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/afa0a6de6973.html",
       "condition": "used",
-      "price": 24990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Ford Explorer 2017 for salein Terrace",
-      "vin": "1FM5K8HT0HGB73206",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/7b4d64c46b61.html",
-      "condition": "used",
-      "price": 17495.0,
+      "price": 12990.0,
       "price_currency": "CAD"
     },
     {
@@ -59,14 +35,6 @@
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/f0b72c878b2e.html",
       "condition": "used",
       "price": 29990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Chrysler 300 2018 for salein Terrace",
-      "vin": "2C3CCAGG5JH283669",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/eef348e41b98.html",
-      "condition": "used",
-      "price": 16990.0,
       "price_currency": "CAD"
     },
     {
@@ -89,6 +57,14 @@
       "name": "Jeep Cherokee 2019 for salein Terrace",
       "vin": "1C4PJMBX7KD468087",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/8acc1c44977c.html",
+      "condition": "used",
+      "price": 24990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 1500 Classic 2019 for salein Terrace",
+      "vin": "1C6RR7FT9KS652055",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/006ba694644c.html",
       "condition": "used",
       "price": 24990.0,
       "price_currency": "CAD"
@@ -118,19 +94,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Chevrolet Silverado 1500 2021 for salein Terrace",
-      "vin": "3GCUYHET7MG451052",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/3f277991fad3.html",
-      "condition": "used",
-      "price": 43990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Jeep Grand Cherokee 2021 for salein Terrace",
       "vin": "1C4RJFAG5MC687113",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/bfd9de3d3cdd.html",
       "condition": "used",
-      "price": 24990.0,
+      "price": 22990.0,
       "price_currency": "CAD"
     },
     {
@@ -138,7 +106,7 @@
       "vin": "3C63R3ELXMG565713",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/b4a5179c53d6.html",
       "condition": "used",
-      "price": 63990.0,
+      "price": 59990.0,
       "price_currency": "CAD"
     },
     {
@@ -154,7 +122,7 @@
       "vin": "2C4RC3FG6NR109046",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/3a0ec30db4d1.html",
       "condition": "used",
-      "price": 35495.0,
+      "price": 31990.0,
       "price_currency": "CAD"
     },
     {
@@ -174,11 +142,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Grand Cherokee L 2022 for salein Terrace",
+      "vin": "1C4RJKDT8N8526812",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/8a12cf4125f4.html",
+      "condition": "used",
+      "price": 34990.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Wagoneer 2022 for salein Terrace",
       "vin": "1C4SJVDT4NS177590",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/3db61ad84e91.html",
       "condition": "used",
-      "price": 45990.0,
+      "price": 44990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 1500 2022 for salein Terrace",
+      "vin": "1C6SRFU91NN241478",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/025e6a4baee5.html",
+      "condition": "used",
+      "price": 101995.0,
       "price_currency": "CAD"
     },
     {
@@ -198,11 +182,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "RAM 1500 Classic 2023 for salein Terrace",
+      "vin": "1C6RR7LT1PS585771",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/6116b5987f76.html",
+      "condition": "used",
+      "price": 42990.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Toyota Corolla Cross 2023 for salein Terrace",
       "vin": "7MUFBABG3PV004075",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/88c5f72b3926.html",
       "condition": "used",
-      "price": 35990.0,
+      "price": 33990.0,
       "price_currency": "CAD"
     },
     {
@@ -211,6 +203,14 @@
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/6e51352b1c5e.html",
       "condition": "used",
       "price": 45990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 3500 2024 for salein Terrace",
+      "vin": "3C63R3CL5RG283280",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/3defe5c93db5.html",
+      "condition": "used",
+      "price": 61990.0,
       "price_currency": "CAD"
     },
     {
@@ -230,11 +230,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Toyota Tundra 2024 for salein Terrace",
+      "vin": "5TFJA5EC3RX021303",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/fa2881470e46.html",
+      "condition": "used",
+      "price": 56990.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Ford Explorer 2025 for salein Terrace",
       "vin": "1FMWK8GC7SGA70605",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/2e2ee4b713a0.html",
       "condition": "used",
-      "price": 57990.0,
+      "price": 56490.0,
       "price_currency": "CAD"
     },
     {
@@ -242,7 +250,7 @@
       "vin": "2HGFE4F85SH018087",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/233ab48e1f40.html",
       "condition": "used",
-      "price": 33990.0,
+      "price": 33980.0,
       "price_currency": "CAD"
     },
     {
@@ -259,6 +267,30 @@
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/8e05d4508048.html",
       "condition": "used",
       "price": 41990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 2500 2025 for salein Terrace",
+      "vin": "3C6UR5EL9SG516385",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/58b0b61674d8.html",
+      "condition": "used",
+      "price": 82990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM ProMaster Cargo Van 2025 for salein Terrace",
+      "vin": "3C6MRVHG3SE519941",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/fa42fe8b44e6.html",
+      "condition": "used",
+      "price": 49990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda Civic 2026 for salein Terrace",
+      "vin": "2HGFE2F59TH103882",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/797c089ec2c5.html",
+      "condition": "used",
+      "price": 31990.0,
       "price_currency": "CAD"
     },
     {
@@ -454,17 +486,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 RAM 1500 4WD Quad Cab 6.4 Ft Box SLTin Terrace",
-      "vin": "1C6RR7GMXES294086",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/3b8e0ea00c27.html",
-      "year": 2014,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 14990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2014 RAM 1500 ",
       "vin": "1C6RR7GMXES294086",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/6f15e21e3f5a.html",
@@ -473,17 +494,6 @@
       "model": "1500",
       "condition": "new",
       "price": 14990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2014 Toyota RAV4 AWD 4dr LEin Terrace",
-      "vin": "2T3BFREV5EW135607",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/54a633876a92.html",
-      "year": 2014,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 17990.0,
       "price_currency": "CAD"
     },
     {
@@ -509,25 +519,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 RAM 2500 4WD Crew Cab 8 Ft Box Laramiein Terrace",
-      "vin": "3C6UR5KL7GG286163",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/abf85e93e2b5.html",
-      "year": 2016,
-      "make": "RAM",
-      "model": "2500",
-      "condition": "used",
-      "price": 24990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Ford Explorer 4WD 4dr Platinumin Terrace",
-      "vin": "1FM5K8HT0HGB73206",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/8b0c443b1fff.html",
+      "name": "2017 Dodge Grand Caravan 4dr Wgn SXTin Terrace",
+      "vin": "2C4RDGBG7HR829731",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/1539e5e14d41.html",
       "year": 2017,
-      "make": "Ford",
-      "model": "Explorer",
+      "make": "Dodge",
+      "model": "Grand Caravan",
       "condition": "used",
-      "price": 17495.0,
+      "price": 12990.0,
       "price_currency": "CAD"
     },
     {
@@ -539,17 +538,6 @@
       "model": "1500",
       "condition": "used",
       "price": 29990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Chrysler 300 300S AWDin Terrace",
-      "vin": "2C3CCAGG5JH283669",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/1f31d5dd8d28.html",
-      "year": 2018,
-      "make": "Chrysler",
-      "model": "300",
-      "condition": "used",
-      "price": 16990.0,
       "price_currency": "CAD"
     },
     {
@@ -581,6 +569,17 @@
       "year": 2019,
       "make": "Jeep",
       "model": "Cherokee",
+      "condition": "used",
+      "price": 24990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 RAM 1500 Classic Express 4x4 Quad Cab 6'4\" Boxin Terrace",
+      "vin": "1C6RR7FT9KS652055",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/3dbfd0f2a665.html",
+      "year": 2019,
+      "make": "RAM",
+      "model": "1500 Classic",
       "condition": "used",
       "price": 24990.0,
       "price_currency": "CAD"
@@ -619,17 +618,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Chevrolet Silverado 1500 Crew Cab Standard Box 4-Wheel Drive High Countryin Terrace",
-      "vin": "3GCUYHET7MG451052",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/6b1093a893b6.html",
-      "year": 2021,
-      "make": "Chevrolet",
-      "model": "Silverado 1500 Crew Cab Standard Box 4-Wheel Drive High Countryin Terrace",
-      "condition": "used",
-      "price": 43990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Jeep Grand Cherokee Laredo 4x4in Terrace",
       "vin": "1C4RJFAG5MC687113",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/465fc493e2ad.html",
@@ -648,7 +636,7 @@
       "make": "RAM",
       "model": "3500",
       "condition": "used",
-      "price": 63990.0,
+      "price": 59990.0,
       "price_currency": "CAD"
     },
     {
@@ -681,7 +669,7 @@
       "make": "Chrysler",
       "model": "Pacifica",
       "condition": "used",
-      "price": 35495.0,
+      "price": 31990.0,
       "price_currency": "CAD"
     },
     {
@@ -707,6 +695,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Jeep Grand Cherokee L Overland 4x4in Terrace",
+      "vin": "1C4RJKDT8N8526812",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/b53ff151daef.html",
+      "year": 2022,
+      "make": "Jeep",
+      "model": "Grand Cherokee L",
+      "condition": "used",
+      "price": 34990.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Jeep Wagoneer Series III 4x4in Terrace",
       "vin": "1C4SJVDT4NS177590",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/dc48386e7d00.html",
@@ -714,7 +713,18 @@
       "make": "Jeep",
       "model": "Wagoneer",
       "condition": "used",
-      "price": 45990.0,
+      "price": 44990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 RAM 1500 TRX 4x4 Crew Cab 5'7\" Boxin Terrace",
+      "vin": "1C6SRFU91NN241478",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/df1080f4c549.html",
+      "year": 2022,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 101995.0,
       "price_currency": "CAD"
     },
     {
@@ -740,6 +750,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 RAM 1500 Classic Warlock 4x4 Crew Cab 5'7\" Boxin Terrace",
+      "vin": "1C6RR7LT1PS585771",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/47dcd5eec616.html",
+      "year": 2023,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used",
+      "price": 42990.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Toyota Corolla Cross Hybrid Sein Terrace",
       "vin": "7MUFBABG3PV004075",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/c62b23fb2680.html",
@@ -759,6 +780,17 @@
       "model": "1500",
       "condition": "used",
       "price": 45990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 RAM 3500 Tradesman 4x4 Crew Cab 6'4\" Boxin Terrace",
+      "vin": "3C63R3CL5RG283280",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/4831af2c5f3e.html",
+      "year": 2024,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "used",
+      "price": 61990.0,
       "price_currency": "CAD"
     },
     {
@@ -824,18 +856,18 @@
       "make": "Ford",
       "model": "Explorer",
       "condition": "used",
-      "price": 57990.0,
+      "price": 56490.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Honda Civic Hybrid Sport Touringin Terrace",
+      "name": "2025 Honda Civic Hybrid Sport eCVT Sedanin Terrace",
       "vin": "2HGFE4F85SH018087",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/2c1a6dfbcb9c.html",
       "year": 2025,
       "make": "Honda",
       "model": "Civic Hybrid",
       "condition": "used",
-      "price": 33990.0,
+      "price": 33980.0,
       "price_currency": "CAD"
     },
     {
@@ -880,6 +912,28 @@
       "model": "Grand Cherokee",
       "condition": "new",
       "price": 41990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 RAM 2500 Rebel 4x4 Crew Cab 6'4\" Boxin Terrace",
+      "vin": "3C6UR5EL9SG516385",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/4cf6e573d00c.html",
+      "year": 2025,
+      "make": "RAM",
+      "model": "2500",
+      "condition": "used",
+      "price": 82990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 RAM ProMaster Cargo Van Tradesman 3500 High Roof 159\" WB w/Pass Seatin Terrace",
+      "vin": "3C6MRVHG3SE519941",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/41790030f937.html",
+      "year": 2025,
+      "make": "RAM",
+      "model": "ProMaster",
+      "condition": "used",
+      "price": 49990.0,
       "price_currency": "CAD"
     },
     {
@@ -998,6 +1052,17 @@
       "model": "Durango",
       "condition": "new",
       "price": 59330.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Honda Civic Sport CVT Sedanin Terrace",
+      "vin": "2HGFE2F59TH103882",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/b234b54bc212.html",
+      "year": 2026,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "used",
+      "price": 31990.0,
       "price_currency": "CAD"
     },
     {
