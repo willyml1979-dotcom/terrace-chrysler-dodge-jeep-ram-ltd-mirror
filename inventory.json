@@ -1,6 +1,6 @@
 {
   "dealership": "Terrace Chrysler Dodge Jeep Ram Ltd",
-  "generated_at": "2026-12-10T16:04:04",
+  "generated_at": "2026-12-10T17:32:54",
   "vehicle_count": 175,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -374,6 +374,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Grand Cherokee L 2027 for salein Terrace",
+      "vin": "1C4RJKAR8V8163677",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/362ca47f7382.html",
+      "condition": "new",
+      "price": 74075.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "RAM 1500 2027 for salein Terrace",
       "vin": "3C6RRFGG8V4514418",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/5305b687cd7b.html",
@@ -486,14 +494,51 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 RAM 1500 ",
-      "vin": "1C6RR7GMXES294086",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/6f15e21e3f5a.html",
-      "year": 2014,
-      "make": "RAM",
-      "model": "1500",
+      "name": "RAM 1500 2024 for salein Terrace",
+      "vin": "1C6SRFFT4RN114092",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/6e51352b1c5e.html",
       "condition": "new",
-      "price": 14990.0,
+      "price": 45990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Corolla Cross Hybrid 2024 for salein Terrace",
+      "vin": "7MUFBABG4RV044488",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/e84f2b039c01.html",
+      "condition": "new",
+      "price": 40490.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota GR Corolla 2024 for salein Terrace",
+      "vin": "JTNABAAE8RA011622",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/ea16e068ea40.html",
+      "condition": "new",
+      "price": 43990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Compass 2025 for salein Terrace",
+      "vin": "3C4NJDFN4ST514727",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/b1fc6a831655.html",
+      "condition": "new",
+      "price": 27990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Grand Cherokee 2025 for salein Terrace",
+      "vin": "1C4RJHAG4S8804028",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/8e05d4508048.html",
+      "condition": "new",
+      "price": 42990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used Vehicles under $20,000 for salein Terrace",
+      "vin": "2C4RDGBG0GR223685",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/6f15e21e3f5a.html",
+      "condition": "new",
+      "price": 16990.0,
       "price_currency": "CAD"
     },
     {
@@ -794,17 +839,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 RAM 1500 ",
-      "vin": "1C6SRFFT4RN114092",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/6e51352b1c5e.html",
-      "year": 2024,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 45990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Toyota Corolla Cross Hybrid XSE AWDin Terrace",
       "vin": "7MUFBABG4RV044488",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/12a587192ddf.html",
@@ -824,28 +858,6 @@
       "model": "GR Corolla",
       "condition": "used",
       "price": 44990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Toyota Corolla Cross Hybrid ",
-      "vin": "7MUFBABG4RV044488",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/e84f2b039c01.html",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "Corolla Cross Hybrid",
-      "condition": "new",
-      "price": 40990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Toyota GR Corolla ",
-      "vin": "JTNABAAE8RA011622",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/ea16e068ea40.html",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "GR Corolla",
-      "condition": "new",
-      "price": 45990.0,
       "price_currency": "CAD"
     },
     {
@@ -893,28 +905,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Jeep Compass ",
-      "vin": "3C4NJDFN4ST514727",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/b1fc6a831655.html",
-      "year": 2025,
-      "make": "Jeep",
-      "model": "Compass",
-      "condition": "new",
-      "price": 34990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Jeep Grand Cherokee ",
-      "vin": "1C4RJHAG4S8804028",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/8e05d4508048.html",
-      "year": 2025,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "new",
-      "price": 41990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 RAM 2500 Rebel 4x4 Crew Cab 6'4\" Boxin Terrace",
       "vin": "3C6UR5EL9SG516385",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/used/4cf6e573d00c.html",
@@ -943,49 +933,29 @@
       "make": "Chrysler",
       "model": "Grand Caravanin Terrace",
       "condition": "new",
-      "price": 48495.0,
+      "price": 49995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chrysler Pacificain Terrace",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/c100dead1afd.html",
-      "year": 2026,
-      "make": "Chrysler",
-      "model": "Pacificain Terrace",
-      "condition": "new",
-      "price": 52195.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chrysler Pacifica Hybridin Terrace",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/faf4a0af22ff.html",
-      "year": 2026,
-      "make": "Chrysler",
-      "model": "Pacifica",
-      "condition": "new",
-      "price": 62290.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Dodge Charger ",
+      "name": "2026 Dodge Chargerin Terrace",
       "vin": "2C3CDANP4TR256377",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/2617593fd7f8.html",
       "year": 2026,
       "make": "Dodge",
-      "model": "Charger",
+      "model": "Chargerin Terrace",
       "condition": "new",
-      "price": 63885.0,
+      "price": 58890.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Dodge Durango ",
+      "name": "2026 Dodge Durangoin Terrace",
       "vin": "1C4RDJDG1TC314445",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/60fa77c71628.html",
       "year": 2026,
       "make": "Dodge",
-      "model": "Durango",
+      "model": "Durangoin Terrace",
       "condition": "new",
-      "price": 59430.0,
+      "price": 54890.0,
       "price_currency": "CAD"
     },
     {
@@ -1066,12 +1036,12 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Cherokee ",
-      "vin": "3C4PJMB22TT268671",
+      "name": "2026 Jeep Cherokeein Terrace",
+      "vin": "3C4PJMB2XTT216074",
       "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/bdb7d3095463.html",
       "year": 2026,
       "make": "Jeep",
-      "model": "Cherokee",
+      "model": "Cherokeein Terrace",
       "condition": "new",
       "price": 48180.0,
       "price_currency": "CAD"
@@ -1192,6 +1162,17 @@
       "model": "Cherokee",
       "condition": "new",
       "price": 58375.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Jeep Cherokee Laredoin Terrace",
+      "vin": "3C4PJMB2XTT216074",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/11d36d755cb3.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Cherokee",
+      "condition": "new",
+      "price": 48180.0,
       "price_currency": "CAD"
     },
     {
@@ -1335,6 +1316,17 @@
       "model": "Compass",
       "condition": "new",
       "price": 46920.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Jeep Compass Sportin Terrace",
+      "vin": "3C4NJDAN7TT186339",
+      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/4b44ca0a7274.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "new",
+      "price": 35190.0,
       "price_currency": "CAD"
     },
     {
@@ -1677,17 +1669,6 @@
       "model": "Wranglerin Terrace",
       "condition": "new",
       "price": 46595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Jeep Grand Cherokee L ",
-      "vin": "1C4RJKAR8V8163677",
-      "url": "https://willyml1979-dotcom.github.io/terrace-chrysler-dodge-jeep-ram-ltd-mirror/new/362ca47f7382.html",
-      "year": 2027,
-      "make": "Jeep",
-      "model": "Grand Cherokee L",
-      "condition": "new",
-      "price": 74075.0,
       "price_currency": "CAD"
     },
     {
